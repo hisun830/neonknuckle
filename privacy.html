@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Privacy Policy — Neon Knuckle</title>
-<meta name="description" content="Privacy Policy for Neon Knuckle and its games, including Aeroshoot." />
+<meta name="description" content="Privacy Policy for Neon Knuckle and its games, including Digbunker and Aeroshoot." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -44,6 +44,12 @@
   li{margin:6px 0}
   a{color:var(--cyan);text-decoration:none}
   a:hover{text-decoration:underline}
+  .doc a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+  .doc h2[id]{scroll-margin-top:1rem}
+  .doc h3{font-size:17px;margin:20px 0 6px}
+  .doc .action{display:inline-block;background:var(--cyan);color:var(--bg);
+    padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+  .doc a:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   strong{color:var(--ink)}
 
   footer{border-top:1px solid var(--line);padding:26px 0 56px}
@@ -56,17 +62,45 @@
 <body>
   <div class="wrap">
     <header>
-      <a class="brand" href="index.html"><span class="glyph">N</span> Neon Knuckle</a>
+      <a class="brand" href="https://neonknuckle.com/neonknuckle/index.html"><span class="glyph">N</span> Neon Knuckle</a>
     </header>
 
     <main class="doc">
       <span class="eyebrow">Legal</span>
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: June 24, 2026</p>
-      <p class="intro">This Privacy Policy explains how Neon Knuckle ("we", "us") handles information when you use our games, including <strong>Aeroshoot</strong> (the "Games"). By using the Games, you agree to the practices described here.</p>
+      <p class="updated">Last updated December 30, 2026</p>
+      <p class="intro">This Privacy Policy explains how Neon Knuckle ("we", "us") handles information when you use our games, including <strong>Digbunker</strong> and <strong>Aeroshoot</strong> (the "Games"). By using the Games, you agree to the practices described here.</p>
 
-      <h2>1. Information we collect</h2>
-      <p>Our Games do not require you to create an account or provide your name or email to play. We and our partners may automatically collect:</p>
+      <p><a href="#digbunker">How Digbunker uses your data</a> &nbsp;·&nbsp; <a href="#digbunker-deletion">Delete your Digbunker account</a></p>
+
+      <h2 id="digbunker">Digbunker on Android</h2>
+      <p>You can play with a save on your phone. When you start the game, Digbunker checks for an existing sign-in and may sign you in automatically through Google Play Games. You can also choose <strong>Link Account</strong> in Settings. A successful sign-in can create a Digbunker account and start cloud backup.</p>
+      <h3>Sign-in and cloud saves</h3>
+      <p>We use Google Play Games and Firebase Authentication to identify your game account. We store a cloud copy of your game data in Google Cloud Firestore in the United States, under your Firebase user ID. This lets you recover progress or move to another device.</p>
+      <p>Your save includes progress, items, currency, purchase and reward records, play time and the last save time. A save identifier and a sequence number help us tell copies apart. If progress on two devices diverges, the game keeps the save with more play time and uses the cloud copy in a tie. Earlier versions may ask you to choose a save.</p>
+      <p>Firebase encrypts data in transit. Our database rules limit access from the game to the signed-in player’s own save. We also use Firebase App Check with Google Play Integrity to check requests and help prevent abuse. The game can read the minimum supported app version without signing in.</p>
+      <p>To stop cloud syncing on this phone, go to <strong>Settings</strong> and choose <strong>Sign Out</strong>. Your local save and the existing cloud copy remain. Other devices can stay signed in.</p>
+
+      <h3>Purchases, analytics and ads</h3>
+      <ul>
+        <li><strong>Google Play</strong> handles payments. Digbunker uses product IDs, order or transaction IDs and purchase receipts to deliver items and prevent duplicate grants. We do not receive your full payment card number.</li>
+        <li><strong>Unity In-App Purchasing</strong> connects the game to Google Play billing. It may process user and device identifiers, approximate location, purchase history, crash reports and performance data to support purchases and analytics. See <a href="https://unity.com/legal/privacy-policy">Unity’s privacy policy</a>.</li>
+        <li><strong>Google Analytics for Firebase</strong> helps us understand gameplay and improve the game. It processes app instance identifiers, device and app information, and events such as sessions, progress, membership status, purchases and ad impressions. Analytics works independently of cloud sign-in.</li>
+        <li><strong>Google AdMob</strong> serves and measures ads. Google may process IP addresses, approximate location, advertising and other device identifiers, ad interactions and diagnostics for ad delivery, measurement and fraud prevention. Where available, Google’s consent form lets you manage your advertising choices. In supported versions you can revisit those choices under <strong>Settings → Ad Privacy</strong> when shown.</li>
+      </ul>
+      <p>Learn how Google handles data in its <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a>.</p>
+
+      <h2 id="digbunker-deletion">Delete your Digbunker account</h2>
+      <p><a href="./account-deletion/">Request account deletion and see what happens to your data</a></p>
+      <p>We keep your account and cloud save while you use cloud backup or keep the account for recovery. Signing out or uninstalling the game leaves this data in the cloud.</p>
+      <p><strong>In the game</strong>, sign in to the account you want to delete. In versions with this option, open <strong>Settings → Delete Account</strong>, review the warning and confirm. You may need to verify your Google Play Games sign-in.</p>
+      <p><strong>By email</strong>, you can request deletion even if you have uninstalled the game or cannot sign in. Send your request to <a href="mailto:neonknuckle830@gmail.com">neonknuckle830@gmail.com</a>. Include your public Google Play Games player name if you know it. We will need to verify ownership. Never send passwords, verification codes or payment details.</p>
+      <p><a class="action" href="mailto:neonknuckle830@gmail.com?subject=Digbunker%20account%20deletion%20request&amp;body=Please%20delete%20my%20Digbunker%20account%20and%20cloud%20save.">Draft a deletion request</a></p>
+      <p>When deletion is complete, we remove your Digbunker sign-in account and cloud save, including progress, inventory and purchase records in that save. This is permanent. The save on your device remains. Your Google Account, Play Games profile and Google Play purchase history are unaffected. Linking again can create a new game account and upload your local save.</p>
+      <p>We use your support email and the information you send to verify ownership, handle your request and reply. We keep this correspondence only as long as needed to handle the request and meet applicable legal obligations. Separate advertising and analytics records follow the retention practices of those services. Contact us about other privacy requests.</p>
+
+      <h2>1. Information we collect across our games</h2>
+      <p>You can play without giving us your name or email address. The information we and our partners may collect automatically depends on the game and the features you use.</p>
       <ul>
         <li><strong>Device and identifier data</strong> — device model, operating system version, language, and an advertising identifier (such as Google Advertising ID or Apple IDFA).</li>
         <li><strong>Usage data</strong> — in-game events, levels played, session length, and similar gameplay analytics.</li>
@@ -82,7 +116,7 @@
       </ul>
 
       <h2>3. Advertising and third-party partners</h2>
-      <p>Our Games show ads served through mediation. These partners may collect and process device identifiers and usage data to deliver and measure ads. Their handling of data is governed by their own privacy policies:</p>
+      <p>Advertising partners vary by game. Digbunker uses Google AdMob as described above. Some of our other games use ad mediation. Partners may process device identifiers and usage data to deliver and measure ads. You can read their privacy policies below.</p>
       <ul>
         <li>AppLovin (MAX mediation) — <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">applovin.com/privacy</a></li>
         <li>Google AdMob — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
@@ -101,7 +135,7 @@
       <p>Our Games are intended for a general audience and are not directed to children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided us information, contact us and we will take appropriate steps.</p>
 
       <h2>6. Data retention and transfers</h2>
-      <p>We retain data only as long as needed for the purposes above. Our partners may process data on servers located in other countries; their policies describe those transfers.</p>
+      <p>We retain data only as long as needed for the purposes above. Our partners may process data on servers located in other countries. Their policies describe those transfers.</p>
 
       <h2>7. Changes to this policy</h2>
       <p>We may update this Privacy Policy from time to time. Changes take effect when posted on this page, and we will update the "Last updated" date above.</p>
@@ -114,7 +148,7 @@
   <footer>
     <div class="wrap foot">
       <span>© 2026 Neon Knuckle</span>
-      <a href="index.html">← Back to home</a>
+      <a href="https://neonknuckle.com/neonknuckle/index.html">← Back to home</a>
     </div>
   </footer>
 </body>
