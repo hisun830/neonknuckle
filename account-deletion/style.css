@@ -1,0 +1,150 @@
+:root {
+  color-scheme: dark;
+  --gold: #ffc45c;
+  --ink: #13161a;
+  --white: #fcf7ef;
+  --line: #414549;
+}
+
+body {
+  max-width: 64rem;
+  margin: auto;
+  padding: 0 clamp(1rem, 5vw, 3rem);
+  background: var(--ink);
+  color: #d5d8dd;
+  font: 1rem/1.55 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header, .contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+header {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--line);
+  font-weight: 650;
+}
+
+header strong {
+  font-size: 1.25rem;
+  font-weight: 950;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h1, h2, dt, strong {
+  color: var(--white);
+}
+
+h1, h2 {
+  margin: 0;
+  letter-spacing: -0.035em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+h1 {
+  margin-top: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+p, dl {
+  margin: 1rem 0 0;
+}
+
+.intro {
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  font-size: 1.125rem;
+}
+
+.columns {
+  display: grid;
+  align-items: start;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+@media (min-width: 57rem) {
+  .columns {
+    grid-template-columns: 1.15fr 1fr;
+  }
+}
+
+.request {
+  padding: clamp(1rem, 4vw, 2rem);
+  background: #20252b;
+  border-top: 0.25rem solid var(--gold);
+  border-radius: 0.5rem;
+}
+
+a, button {
+  color: var(--gold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--white);
+  outline-offset: 0.25rem;
+}
+
+.draft {
+  display: block;
+  margin: 1.5rem 0 0.5rem;
+  padding: 0.9rem;
+  border-radius: 0.35rem;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 750;
+  text-align: center;
+  text-decoration: none;
+}
+
+.draft:hover {
+  background: #ffd88f;
+}
+
+#address {
+  user-select: all;
+}
+
+button {
+  border: 0;
+  padding: 0.65rem 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+#status {
+  margin-top: 0;
+  color: var(--gold);
+}
+
+.details section + section, footer {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+dt {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+dd {
+  margin: 0.125rem 0 0;
+}
+
+footer {
+  padding-bottom: 2rem;
+}
